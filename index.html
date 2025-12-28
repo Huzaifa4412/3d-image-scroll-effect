@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3d-image-scroll-effect</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <div class="w-full bg-zinc-900">
+      <!-- Scroll Down Text -->
+      <div
+        class="scroll-down w-full h-screen flex items-center justify-center text-white text-3xl font-bold"
+      >
+        Scroll Down
+      </div>
+
+      <div class="parent w-full bg-zinc-500 relative top-0 left-0">
+        <div class="content w-full h-screen sticky top-0 left-0">
+          <canvas id="frames" class="w-full h-full"></canvas>
+
+          <!-- Overlay Elements -->
+          <div
+            class="overlay absolute inset-0 flex flex-col items-center justify-center pointer-events-none"
+          >
+            <h1 class="hero-heading text-white text-6xl font-bold mb-4">
+              Welcome to 3D Scroll
+            </h1>
+            <p class="hero-sub text-white text-2xl mb-6">
+              Experience the magic of scroll animation
+            </p>
+            <button
+              class="cta-btn bg-blue-600 text-white px-6 py-3 rounded-lg text-xl"
+            >
+              Get Started
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Up Text -->
+      <div
+        class="scroll-up w-full h-screen flex items-center justify-center text-white text-3xl font-bold"
+      >
+        Scroll Up
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
